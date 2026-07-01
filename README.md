@@ -56,7 +56,9 @@ node server.js
 | POST | /api/jobs/webhook | QStash webhook handler |
 
 ## Job Lifecycle
+Pending → Processing → Completed
+→ Failed
 ## Author
 
-**Anand Bugalia**
+**Anand Bugalia**<br>
 IIT Kanpur
