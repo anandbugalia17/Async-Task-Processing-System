@@ -1,4 +1,4 @@
-# syringe-intern-backend
+# Async-Task-Processing System
 
 Node.js + Express backend for async background task processing. 
 Modeled after syringe.ai's production architecture using 
